@@ -1,1 +1,2 @@
-Welcome to the SmileBot wiki!
+## Üdvözlünk a SmileBot wikijében!
+
