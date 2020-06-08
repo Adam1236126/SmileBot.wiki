@@ -1,2 +1,0 @@
-## Üdvözlünk!
-Parancsok
