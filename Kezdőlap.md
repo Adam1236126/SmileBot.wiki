@@ -1,2 +1,0 @@
-## Üdvözlünk a SmileBot wikijében!
-
